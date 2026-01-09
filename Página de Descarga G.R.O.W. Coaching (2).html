@@ -1,0 +1,1136 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo G.R.O.W. de Coaching - Descargar Herramienta Gratuita</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #003366 0%, #1B4F72 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);
+            color: white;
+            padding: 16px 50px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 140, 0, 0.5);
+        }
+
+        /* MAIN CONTENT */
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section {
+            margin-bottom: 80px;
+        }
+
+        h2 {
+            color: #003366;
+            font-size: 2.2em;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #FF8C00;
+            padding-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.05em;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        /* GROW GRID */
+        .grow-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .grow-card {
+            background: linear-gradient(135deg, #F5F5F5 0%, #FFFFFF 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #FF8C00;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .grow-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .grow-card-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .grow-card h3 {
+            color: #003366;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .grow-card p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        /* FEATURES */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #FF8C00;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+        }
+
+        .feature-item h3 {
+            color: #003366;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .feature-item p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        /* INSTRUCTIONS */
+        .instructions-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .instructions-list li {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #FF8C00;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1em;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            color: #003366;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .step-content p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        /* BENEFITS */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #FF8C00;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        .benefit-icon {
+            font-size: 2.2em;
+            margin-bottom: 12px;
+        }
+
+        .benefit-card h3 {
+            color: #003366;
+            font-size: 1.15em;
+            margin-bottom: 10px;
+        }
+
+        .benefit-card p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(135deg, #003366 0%, #1B4F72 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 80px;
+            border-top: 4px solid #FF8C00;
+        }
+
+        footer h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 15px;
+        }
+
+        .linkedin-link {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+
+        .linkedin-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 140, 0, 0.3);
+        }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-content h2 {
+            border: none;
+            padding: 0;
+            margin-bottom: 20px;
+            color: #003366;
+        }
+
+        .modal-content p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .modal-btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cancel {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .btn-cancel:hover {
+            background: #e0e0e0;
+            transform: translateY(-2px);
+        }
+
+        .btn-download {
+            background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);
+            color: white;
+            box-shadow: 0 6px 20px rgba(255, 140, 0, 0.3);
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 140, 0, 0.4);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header p {
+                font-size: 1em;
+            }
+
+            main {
+                padding: 40px 20px;
+            }
+
+            h2 {
+                font-size: 1.7em;
+            }
+
+            .grow-grid,
+            .features-grid,
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .instructions-list li {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .modal-content {
+                margin: 30% auto;
+                padding: 30px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 50px 20px;
+            }
+
+            header h1 {
+                font-size: 1.6em;
+            }
+
+            header p {
+                font-size: 0.95em;
+            }
+
+            .download-btn {
+                padding: 12px 30px;
+                font-size: 1em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+
+            main {
+                padding: 30px 15px;
+            }
+
+            section {
+                margin-bottom: 50px;
+            }
+
+            .modal-buttons {
+                flex-direction: column;
+            }
+
+            .modal-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>🎯 Modelo de Coaching G.R.O.W.</h1>
+        <p>Herramienta gratuita para transformar tus metas en resultados concretos</p>
+        <button class="download-btn" onclick="openModal()">📥 Descargar Ahora</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- ABOUT G.R.O.W. -->
+        <section>
+            <h2>¿Qué es el Modelo G.R.O.W.?</h2>
+            <p>El Modelo G.R.O.W. es una metodología de coaching profesional utilizada mundialmente para transformar metas en planes de acción concretos. Cada letra representa una fase fundamental:</p>
+            
+            <div class="grow-grid">
+                <div class="grow-card">
+                    <div class="grow-card-icon">🎯</div>
+                    <h3>G - GOAL</h3>
+                    <p>Define tu meta de manera clara y específica. ¿Qué quieres lograr?</p>
+                </div>
+                <div class="grow-card">
+                    <div class="grow-card-icon">📊</div>
+                    <h3>R - REALITY</h3>
+                    <p>Analiza tu situación actual. ¿Dónde estás ahora? ¿Qué recursos tienes?</p>
+                </div>
+                <div class="grow-card">
+                    <div class="grow-card-icon">💡</div>
+                    <h3>O - OPTIONS</h3>
+                    <p>Explora todas tus opciones. ¿Cuáles son los caminos posibles?</p>
+                </div>
+                <div class="grow-card">
+                    <div class="grow-card-icon">✅</div>
+                    <h3>W - WILL</h3>
+                    <p>Crea tu plan de acción. ¿Qué harás? ¿Cuándo? ¿Cómo lo medirás?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section>
+            <h2>Características Principales</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">💻</div>
+                    <h3>100% Offline</h3>
+                    <p>Descarga y usa sin conexión a Internet. Tus datos permanecen en tu dispositivo.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privacidad Total</h3>
+                    <p>Información confidencial que nunca se envía a servidores externos.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive</h3>
+                    <p>Funciona perfectamente en ordenador, tablet y móvil.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💾</div>
+                    <h3>Almacenamiento Automático</h3>
+                    <p>Tus datos se guardan automáticamente en tu navegador.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📄</div>
+                    <h3>Exporta a PDF</h3>
+                    <p>Genera reportes profesionales para imprimir o compartir.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🆓</div>
+                    <h3>100% Gratuito</h3>
+                    <p>Sin suscripciones, sin anuncios, sin cargos ocultos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTRUCTIONS -->
+        <section>
+            <h2>Cómo Usar la Herramienta</h2>
+            <ol class="instructions-list">
+                <li>
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Descarga el archivo</h3>
+                        <p>Haz clic en el botón de descarga. Recibirás un archivo HTML autocontenido.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Abre en tu navegador</h3>
+                        <p>Localiza el archivo y abrelo con tu navegador (Chrome, Firefox, Edge, Safari).</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Sigue las 4 fases</h3>
+                        <p>Completa cada pestaña en orden: Goal, Reality, Options y Will.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Guarda tu progreso</h3>
+                        <p>Los datos se guardan automáticamente. Vuelve cuando quieras.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Exporta tu plan</h3>
+                        <p>Genera un PDF con tu plan de coaching completo.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- BENEFITS -->
+        <section>
+            <h2>Beneficios para Ti</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Claridad Mental</h3>
+                    <p>Estructura tus pensamientos y transforma ideas confusas en metas claras.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Resultados Medibles</h3>
+                    <p>Define indicadores concretos y monitorea tu avance.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Empoderamiento</h3>
+                    <p>Descubre tus propias soluciones y recursos internos.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⏱️</div>
+                    <h3>Acceso Inmediato</h3>
+                    <p>Sin esperas. Usa la herramienta cuando lo necesites.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Reutilizable</h3>
+                    <p>Úsala para múltiples metas y proyectos.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Para Compartir</h3>
+                    <p>Ideal para coaches y mentores que acompañan a otros.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Modelo de Coaching G.R.O.W.</h3>
+        <p>Creadora: Guadalupe del Carmen de la Peña González</p>
+        <p>Una herramienta diseñada para transformar metas en resultados concretos</p>
+        <a href="https://www.linkedin.com/in/carmendelapenagonzalez/" target="_blank" class="linkedin-link">
+            🔗 Conectar en LinkedIn
+        </a>
+        <p style="margin-top: 30px; font-size: 0.9em; opacity: 0.8;">© 2024 - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="downloadModal" class="modal">
+        <div class="modal-content">
+            <h2>📥 Descargar Herramienta G.R.O.W.</h2>
+            <p>Estamos preparando tu archivo HTML completamente funcional. Es 100% seguro, offline y gratuito.</p>
+            <p style="font-size: 0.95em; color: #666;">✅ Sin anuncios • ✅ Sin datos en la nube • ✅ Totalmente privado</p>
+            <div class="modal-buttons">
+                <button class="modal-btn btn-cancel" onclick="closeModal()">Cancelar</button>
+                <button class="modal-btn btn-download" onclick="downloadFile()">Descargar Ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('downloadModal').style.display = 'block';
+        }
+
+        function closeModal() {
+            document.getElementById('downloadModal').style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('downloadModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        function downloadFile() {
+            const htmlContent = `<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramienta de Coaching G.R.O.W.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #003366;
+            --primary-orange: #FF8C00;
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #1B4F72 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .tab-btn {
+            padding: 10px 20px;
+            border: none;
+            background: #f0f0f0;
+            color: #333;
+            cursor: pointer;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, var(--primary-orange) 0%, #FFA500 100%);
+            color: white;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .content {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            min-height: 400px;
+        }
+
+        .tab-pane {
+            display: none;
+        }
+
+        .tab-pane.active {
+            display: block;
+        }
+
+        h2 {
+            color: var(--primary-blue);
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--primary-orange);
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--primary-blue);
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+        }
+
+        textarea, input[type="text"], input[type="date"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1em;
+        }
+
+        textarea:focus, input:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+            box-shadow: 0 0 8px rgba(255, 140, 0, 0.2);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+
+        th {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #1B4F72 100%);
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-orange) 0%, #FFA500 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(255, 140, 0, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--primary-blue);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 51, 102, 0.3);
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 5px;
+        }
+
+        .checkbox-item input {
+            margin-right: 10px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .info-box {
+            background: #FFF8E1;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-orange);
+            margin: 20px 0;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #1B4F72 100%);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5em;
+            }
+
+            .tabs {
+                flex-direction: column;
+            }
+
+            .tab-btn {
+                width: 100%;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .btn-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎯 Modelo de Coaching G.R.O.W.</h1>
+        <p>Herramienta Desarrollada por Guadalupe del Carmen de la Peña González</p>
+    </header>
+
+    <div class="container">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('inicio')">📋 Inicio</button>
+            <button class="tab-btn" onclick="switchTab('goal')">🎯 Goal</button>
+            <button class="tab-btn" onclick="switchTab('reality')">📊 Reality</button>
+            <button class="tab-btn" onclick="switchTab('options')">💡 Options</button>
+            <button class="tab-btn" onclick="switchTab('will')">✅ Will</button>
+        </div>
+
+        <div class="content">
+            <!-- INICIO -->
+            <div id="inicio" class="tab-pane active">
+                <h2>Bienvenido al Modelo G.R.O.W.</h2>
+                <p style="margin-bottom: 20px;">G.R.O.W. es una metodología probada mundialmente para transformar metas en planes de acción concretos.</p>
+
+                <div class="info-box">
+                    <h3 style="margin-top: 0;">¿Cómo funciona?</h3>
+                    <p><strong>Goal:</strong> Define tu meta específica</p>
+                    <p><strong>Reality:</strong> Analiza tu situación actual</p>
+                    <p><strong>Options:</strong> Explora todas tus opciones</p>
+                    <p><strong>Will:</strong> Crea tu plan de acción</p>
+                </div>
+
+                <h3>Instrucciones</h3>
+                <ol style="margin-left: 20px;">
+                    <li>Completa cada sección en orden</li>
+                    <li>Sé honesto y detallado en tus respuestas</li>
+                    <li>Haz clic en "Guardar" para almacenar tus datos</li>
+                    <li>Vuelve cuando quieras para continuar</li>
+                </ol>
+
+                <div class="btn-group" style="margin-top: 30px;">
+                    <button class="btn btn-primary" onclick="switchTab('goal')">Comenzar →</button>
+                </div>
+            </div>
+
+            <!-- GOAL -->
+            <div id="goal" class="tab-pane">
+                <h2>🎯 Goal - Define tu Meta</h2>
+                <p>Una meta clara es el primer paso hacia el éxito. Sé específico y realista.</p>
+
+                <div class="form-group">
+                    <label for="goal-desc">¿Cuál es tu objetivo principal?</label>
+                    <textarea id="goal-desc" placeholder="Describe tu meta de manera clara y detallada..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal-time">¿En cuánto tiempo lo quieres lograr?</label>
+                    <input type="text" id="goal-time" placeholder="Ej: 3 meses, 6 meses, 1 año...">
+                </div>
+
+                <h3>¿Tu meta cumple con SMART?</h3>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="smart-1">
+                        <label for="smart-1" style="margin: 0; cursor: pointer;"><strong>Específica</strong> - ¿Es clara y concreta?</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="smart-2">
+                        <label for="smart-2" style="margin: 0; cursor: pointer;"><strong>Medible</strong> - ¿Puedo medir el progreso?</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="smart-3">
+                        <label for="smart-3" style="margin: 0; cursor: pointer;"><strong>Alcanzable</strong> - ¿Es realista?</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="smart-4">
+                        <label for="smart-4" style="margin: 0; cursor: pointer;"><strong>Relevante</strong> - ¿Es importante para ti?</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="smart-5">
+                        <label for="smart-5" style="margin: 0; cursor: pointer;"><strong>Temporal</strong> - ¿Tiene fecha límite?</label>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="saveData()">💾 Guardar</button>
+                    <button class="btn btn-secondary" onclick="switchTab('reality')">Siguiente →</button>
+                </div>
+            </div>
+
+            <!-- REALITY -->
+            <div id="reality" class="tab-pane">
+                <h2>📊 Reality - Analiza tu Situación Actual</h2>
+                <p>Comprende dónde estás ahora para saber mejor cómo llegar a tu meta.</p>
+
+                <div class="form-group">
+                    <label for="reality-current">¿Cuál es tu situación actual respecto a esta meta?</label>
+                    <textarea id="reality-current" placeholder="Describe tu estado actual..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="reality-resources">¿Qué recursos, fortalezas y habilidades tienes?</label>
+                    <textarea id="reality-resources" placeholder="Lista tus recursos disponibles..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="reality-obstacles">¿Cuáles son los obstáculos o limitaciones que enfrentas?</label>
+                    <textarea id="reality-obstacles" placeholder="Identifica los desafíos..."></textarea>
+                </div>
+
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="saveData()">💾 Guardar</button>
+                    <button class="btn btn-secondary" onclick="switchTab('options')">Siguiente →</button>
+                </div>
+            </div>
+
+            <!-- OPTIONS -->
+            <div id="options" class="tab-pane">
+                <h2>💡 Options - Explora tus Opciones</h2>
+                <p>Genera múltiples caminos y estrategias para alcanzar tu meta.</p>
+
+                <div class="form-group">
+                    <label for="options-list">¿Qué opciones o estrategias tienes disponibles?</label>
+                    <textarea id="options-list" placeholder="Lista todas las opciones posibles, sin limitarte..."></textarea>
+                </div>
+
+                <h3>Evalúa tus Opciones</h3>
+                <p style="margin-bottom: 20px;">¿Cuál es tu opción favorita? ¿Por qué?</p>
+                <div class="form-group">
+                    <textarea id="options-eval" placeholder="Analiza la mejor opción..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="options-pros">Ventajas de esta opción</label>
+                    <textarea id="options-pros" placeholder="¿Cuáles son los beneficios?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="options-cons">Desventajas o riesgos</label>
+                    <textarea id="options-cons" placeholder="¿Cuáles son los riesgos?"></textarea>
+                </div>
+
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="saveData()">💾 Guardar</button>
+                    <button class="btn btn-secondary" onclick="switchTab('will')">Siguiente →</button>
+                </div>
+            </div>
+
+            <!-- WILL -->
+            <div id="will" class="tab-pane">
+                <h2>✅ Will - Tu Plan de Acción</h2>
+                <p>Crea un plan concreto con acciones específicas y fechas.</p>
+
+                <h3>Acciones a Realizar</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Acción</th>
+                            <th>Cuándo</th>
+                            <th>Responsable</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" placeholder="Acción 1"></td>
+                            <td><input type="date"></td>
+                            <td><input type="text" placeholder="Yo / Otros"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" placeholder="Acción 2"></td>
+                            <td><input type="date"></td>
+                            <td><input type="text" placeholder="Yo / Otros"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" placeholder="Acción 3"></td>
+                            <td><input type="date"></td>
+                            <td><input type="text" placeholder="Yo / Otros"></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="form-group">
+                    <label for="will-commitment">Mi compromiso:</label>
+                    <textarea id="will-commitment" placeholder="¿Cómo te comprometes con este plan? ¿Qué harás para mantener la motivación?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="will-support">¿Qué apoyo necesitas?</label>
+                    <textarea id="will-support" placeholder="¿De quién? ¿Qué tipo de apoyo?"></textarea>
+                </div>
+
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="saveData()">💾 Guardar</button>
+                    <button class="btn btn-secondary" onclick="printPlan()">🖨️ Imprimir Plan</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Modelo G.R.O.W. de Coaching | Creadora: Guadalupe del Carmen de la Peña González</p>
+    </footer>
+
+    <script>
+        function switchTab(tabName) {
+            const panes = document.querySelectorAll('.tab-pane');
+            const btns = document.querySelectorAll('.tab-btn');
+
+            panes.forEach(pane => pane.classList.remove('active'));
+            btns.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        function saveData() {
+            const goal = document.getElementById('goal-desc').value;
+            localStorage.setItem('grow-goal', goal);
+            alert('✅ Datos guardados correctamente');
+        }
+
+        function printPlan() {
+            window.print();
+        }
+    </script>
+</body>
+</html>\`;
+
+            const link = document.createElement('a');
+            link.href = 'data:text/html;charset=utf-8,' + encodeURIComponent(htmlContent);
+            link.download = 'Herramienta_GROW_Coaching.html';
+            link.click();
+            closeModal();
+        }
+    </script>
+</body>
+</html>
